@@ -1,0 +1,11 @@
+# 运行时产物：配置是首次运行自动生成的，每个人的不一样
+BossKey.ini
+BossKey.ini.state
+BossKey.log
+
+# 测试跑出来的临时文件和结果
+tests/_tmp/
+tests/last-run.txt
+
+# 不是本项目的文件（别的插件在这个目录里生成的）
+.video_agent/
